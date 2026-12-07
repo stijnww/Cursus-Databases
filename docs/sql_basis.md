@@ -1,5 +1,21 @@
 # SQL basis
 
+## CREATE TABLE
+
+Met `CREATE TABLE` maak je een nieuwe tabel aan. Je geeft de tabel een naam en bepaalt welke kolommen erin staan. Per kolom geef je een datatype op, bijvoorbeeld voor tekst, getallen of datums.
+
+Voorbeeld:
+
+```sql
+CREATE TABLE klanten (
+    klant_id INT,
+    naam VARCHAR(100),
+    geboortedatum DATE
+);
+```
+
+Dit maakt een tabel `klanten` met een kolom voor een getal, een kolom voor tekst en een kolom voor een datum.
+
 ## SELECT
 
 `SELECT` wordt gebruikt om gegevens uit een database op te halen. Het is waarschijnlijk het meest gebruikte SQL-commando.
@@ -85,17 +101,19 @@ Let op: ook hier is `WHERE` belangrijk. Zonder `WHERE` zouden alle gegevens uit 
 
 ## Samenvatting
 
-De basisbewerkingen in SQL zijn:
+Veelgebruikte SQL-commando's in dit hoofdstuk zijn:
 
+- `CREATE TABLE`: een tabel aanmaken
 - `SELECT`: gegevens lezen
 - `INSERT`: gegevens toevoegen
 - `UPDATE`: gegevens aanpassen
 - `DELETE`: gegevens verwijderen
 
-Deze vier opdrachten vormen de kern van het werken met relationele databases.
+Met deze opdrachten kun je tabellen aanmaken en gegevens lezen en aanpassen.
 
 ## In één oogopslag
 
+- `CREATE TABLE` = maak een tabel aan
 - `SELECT` = lees gegevens
 - `INSERT` = voeg gegevens toe
 - `UPDATE` = wijzig gegevens
@@ -105,6 +123,7 @@ Deze vier opdrachten vormen de kern van het werken met relationele databases.
 
 | Commando | Doel | Voorbeeld |
 |---|---|---|
+| `CREATE TABLE` | Een tabel aanmaken | `CREATE TABLE klanten (...);` |
 | `SELECT` | Gegevens ophalen | `SELECT * FROM klanten;` |
 | `INSERT` | Nieuwe gegevens toevoegen | `INSERT INTO klanten ...` |
 | `UPDATE` | Bestaande gegevens aanpassen | `UPDATE klanten SET ...` |

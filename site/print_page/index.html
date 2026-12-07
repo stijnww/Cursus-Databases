@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -55,19 +55,13 @@
     
       <link rel="stylesheet" href="../overrides.css">
     
-    <script>__md_scope=new URL("/",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
     
     
-  
-        <script type="text/javascript">
-        document.addEventListener('DOMContentLoaded', function () {
-            remove_material_navigation();remove_mkdocs_theme_navigation();generate_toc();
-        })
-        </script>
-        </head>
+  </head>
   
   
     
@@ -650,15 +644,7 @@
 
 
 
-<div id="print-site-page" class="print-site-enumerate-headings print-site-enumerate-figures">
-        <section class="print-page">
-            <div id="print-page-toc" data-toc-depth="3">
-                <nav role='navigation' class='print-page-toc-nav'>
-                <h1 class='print-page-toc-title'>Table of Contents</h1>
-                </nav>
-            </div>
-        </section>
-        <section class="print-page" id="index" heading-number="1"><h1 id="index-welkom-bij-de-cursus-databases">Welkom bij de cursus Databases</h1>
+<div id="print-site-page" class="print-site-enumerate-headings print-site-enumerate-figures"><section class="print-page"><div id="print-page-toc"><nav role="navigation" class="print-page-toc-nav"><h1 class="print-page-toc-title">Table of Contents</h1><ul><li><a href="#index">1 Home</a></li><li><a href="#inleiding">2 Inleiding</a></li><li><a href="#relationele_modellen">3 Relationele modellen</a></li><li><a href="#er_diagrammen">4 ER-diagrammen</a></li><li><a href="#sql_basis">5 SQL basis</a></li><li><a href="#joins">6 Joins</a></li><li><a href="#normalisatie">7 Normalisatie</a></li><li><a href="#indexen_performantie">8 Indexen en performantie</a></li><li><a href="#transacties">9 Transacties</a></li><li><a href="#praktijkcases">10 Praktijkcases</a></li></ul></nav></div></section><section class="print-page" id="index" heading-number="1"><h1 id="index-welkom-bij-de-cursus-databases">Welkom bij de cursus Databases</h1>
 <p>Deze website helpt je om databases te leren kennen, ontwerpen en gebruiken. In deze cursus bekijken we hoe je gegevens op een gestructureerde manier opslaat, hoe je die met SQL bevraagt en hoe je een goed databaseontwerp maakt. Kies een hoofdstuk in de navigatie om te starten!</p>
 <p><img alt="Database design and optimization" src="../assets/images/database-design-optimization.jpg" /></p></section><section class="print-page" id="inleiding" heading-number="2"><h1 id="inleiding-inleiding">Inleiding</h1>
 <h2 id="inleiding-wat-is-een-database">Wat is een database?</h2>
@@ -775,7 +761,7 @@
 <li>een duidelijke naam en structuur.</li>
 </ul>
 <p>Voorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span>
+<div class="highlight" id="relationele_modellen-__highlight_1"><pre><span></span><code><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span>
 <span class="w">    </span><span class="n">klant_id</span><span class="w"> </span><span class="nb">INT</span><span class="p">,</span>
 <span class="w">    </span><span class="n">naam</span><span class="w"> </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">100</span><span class="p">),</span>
 <span class="w">    </span><span class="n">email</span><span class="w"> </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
@@ -791,7 +777,7 @@
 <h2 id="relationele_modellen-primaire-sleutels">Primaire sleutels</h2>
 <p>Een primaire sleutel is een kolom of combinatie van kolommen die elke rij in een tabel uniek maakt. Hiermee kun je elke record precies identificeren.</p>
 <p>Voorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span>
+<div class="highlight" id="relationele_modellen-__highlight_2"><pre><span></span><code><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span>
 <span class="w">    </span><span class="n">klant_id</span><span class="w"> </span><span class="nb">INT</span><span class="w"> </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="p">,</span>
 <span class="w">    </span><span class="n">naam</span><span class="w"> </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">100</span><span class="p">),</span>
 <span class="w">    </span><span class="n">email</span><span class="w"> </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
@@ -807,7 +793,7 @@
 <h2 id="relationele_modellen-vreemde-sleutels">Vreemde sleutels</h2>
 <p>Een vreemde sleutel is een kolom in een tabel die verwijst naar de primaire sleutel van een andere tabel. Hiermee leg je relaties tussen tabellen vast.</p>
 <p>Voorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">bestellingen</span><span class="w"> </span><span class="p">(</span>
+<div class="highlight" id="relationele_modellen-__highlight_3"><pre><span></span><code><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">bestellingen</span><span class="w"> </span><span class="p">(</span>
 <span class="w">    </span><span class="n">bestel_id</span><span class="w"> </span><span class="nb">INT</span><span class="w"> </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="p">,</span>
 <span class="w">    </span><span class="n">klant_id</span><span class="w"> </span><span class="nb">INT</span><span class="p">,</span>
 <span class="w">    </span><span class="n">totaal</span><span class="w"> </span><span class="nb">DECIMAL</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">2</span><span class="p">),</span>
@@ -954,35 +940,45 @@
 <li>Teken of beschrijf een ER-diagram voor een winkel met de entiteiten <code>klant</code>, <code>bestelling</code> en <code>product</code>. Geef aan welke relaties er zijn.</li>
 <li>Wat is het verschil tussen een entiteit en een attribuut? Geef voor beide een voorbeeld uit een schooldatabase.</li>
 </ol></section><section class="print-page" id="sql_basis" heading-number="5"><h1 id="sql_basis-sql-basis">SQL basis</h1>
+<h2 id="sql_basis-create-table">CREATE TABLE</h2>
+<p>Met <code>CREATE TABLE</code> maak je een nieuwe tabel aan. Je geeft de tabel een naam en bepaalt welke kolommen erin staan. Per kolom geef je een datatype op, bijvoorbeeld voor tekst, getallen of datums.</p>
+<p>Voorbeeld:</p>
+<div class="highlight" id="sql_basis-__highlight_1"><pre><span></span><code><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="n">klant_id</span><span class="w"> </span><span class="nb">INT</span><span class="p">,</span>
+<span class="w">    </span><span class="n">naam</span><span class="w"> </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">100</span><span class="p">),</span>
+<span class="w">    </span><span class="n">geboortedatum</span><span class="w"> </span><span class="nb">DATE</span>
+<span class="p">);</span>
+</code></pre></div>
+<p>Dit maakt een tabel <code>klanten</code> met een kolom voor een getal, een kolom voor tekst en een kolom voor een datum.</p>
 <h2 id="sql_basis-select">SELECT</h2>
 <p><code>SELECT</code> wordt gebruikt om gegevens uit een database op te halen. Het is waarschijnlijk het meest gebruikte SQL-commando.</p>
 <p>Basisvoorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="o">*</span>
+<div class="highlight" id="sql_basis-__highlight_2"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="o">*</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span><span class="p">;</span>
 </code></pre></div>
 <p>Deze query geeft alle kolommen en alle rijen uit de tabel <code>klanten</code> terug.</p>
 <p>Als je alleen bepaalde kolommen wilt zien:</p>
-<div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
+<div class="highlight" id="sql_basis-__highlight_3"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span><span class="p">;</span>
 </code></pre></div>
 <p>Je kunt ook voorwaarden toevoegen met <code>WHERE</code>:</p>
-<div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
+<div class="highlight" id="sql_basis-__highlight_4"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 </code></pre></div>
 <p>Met <code>ORDER BY</code> kun je resultaten sorteren:</p>
-<div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
+<div class="highlight" id="sql_basis-__highlight_5"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">ORDER</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="n">naam</span><span class="w"> </span><span class="k">ASC</span><span class="p">;</span>
 </code></pre></div>
 <h2 id="sql_basis-insert">INSERT</h2>
 <p><code>INSERT</code> wordt gebruikt om nieuwe records aan een tabel toe te voegen.</p>
 <p>Basisvoorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span><span class="p">)</span>
+<div class="highlight" id="sql_basis-__highlight_6"><pre><span></span><code><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span><span class="p">)</span>
 <span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="s1">'Anna'</span><span class="p">,</span><span class="w"> </span><span class="s1">'anna@example.com'</span><span class="p">);</span>
 </code></pre></div>
 <p>Je kunt meerdere records tegelijk invoegen:</p>
-<div class="highlight"><pre><span></span><code><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span><span class="p">)</span>
+<div class="highlight" id="sql_basis-__highlight_7"><pre><span></span><code><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span><span class="p">)</span>
 <span class="k">VALUES</span>
 <span class="w">    </span><span class="p">(</span><span class="s1">'Bob'</span><span class="p">,</span><span class="w"> </span><span class="s1">'bob@example.com'</span><span class="p">),</span>
 <span class="w">    </span><span class="p">(</span><span class="s1">'Celine'</span><span class="p">,</span><span class="w"> </span><span class="s1">'celine@example.com'</span><span class="p">);</span>
@@ -990,7 +986,7 @@
 <h2 id="sql_basis-update">UPDATE</h2>
 <p><code>UPDATE</code> wordt gebruikt om bestaande gegevens te wijzigen.</p>
 <p>Voorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">UPDATE</span><span class="w"> </span><span class="n">klanten</span>
+<div class="highlight" id="sql_basis-__highlight_8"><pre><span></span><code><span class="k">UPDATE</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">SET</span><span class="w"> </span><span class="n">email</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'nieuw@email.com'</span>
 <span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 </code></pre></div>
@@ -998,21 +994,23 @@
 <h2 id="sql_basis-delete">DELETE</h2>
 <p><code>DELETE</code> wordt gebruikt om records uit een tabel te verwijderen.</p>
 <p>Voorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">DELETE</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
+<div class="highlight" id="sql_basis-__highlight_9"><pre><span></span><code><span class="k">DELETE</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 </code></pre></div>
 <p>Let op: ook hier is <code>WHERE</code> belangrijk. Zonder <code>WHERE</code> zouden alle gegevens uit de tabel worden verwijderd.</p>
 <h2 id="sql_basis-samenvatting">Samenvatting</h2>
-<p>De basisbewerkingen in SQL zijn:</p>
+<p>Veelgebruikte SQL-commando's in dit hoofdstuk zijn:</p>
 <ul>
+<li><code>CREATE TABLE</code>: een tabel aanmaken</li>
 <li><code>SELECT</code>: gegevens lezen</li>
 <li><code>INSERT</code>: gegevens toevoegen</li>
 <li><code>UPDATE</code>: gegevens aanpassen</li>
 <li><code>DELETE</code>: gegevens verwijderen</li>
 </ul>
-<p>Deze vier opdrachten vormen de kern van het werken met relationele databases.</p>
+<p>Met deze opdrachten kun je tabellen aanmaken en gegevens lezen en aanpassen.</p>
 <h2 id="sql_basis-in-een-oogopslag">In één oogopslag</h2>
 <ul>
+<li><code>CREATE TABLE</code> = maak een tabel aan</li>
 <li><code>SELECT</code> = lees gegevens</li>
 <li><code>INSERT</code> = voeg gegevens toe</li>
 <li><code>UPDATE</code> = wijzig gegevens</li>
@@ -1028,6 +1026,11 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><code>CREATE TABLE</code></td>
+<td>Een tabel aanmaken</td>
+<td><code>CREATE TABLE klanten (...);</code></td>
+</tr>
 <tr>
 <td><code>SELECT</code></td>
 <td>Gegevens ophalen</td>
@@ -1058,7 +1061,7 @@
 <h2 id="joins-inner-join">INNER JOIN</h2>
 <p>Een <code>INNER JOIN</code> retourneert alleen de records die aan beide tabellen voldoen. Met andere woorden: je krijgt alleen de combinaties die bestaan in beide tabellen.</p>
 <p>Voorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">klanten</span><span class="p">.</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">bestellingen</span><span class="p">.</span><span class="n">bestel_id</span>
+<div class="highlight" id="joins-__highlight_1"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">klanten</span><span class="p">.</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">bestellingen</span><span class="p">.</span><span class="n">bestel_id</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">INNER</span><span class="w"> </span><span class="k">JOIN</span><span class="w"> </span><span class="n">bestellingen</span><span class="w"> </span><span class="k">ON</span><span class="w"> </span><span class="n">klanten</span><span class="p">.</span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">bestellingen</span><span class="p">.</span><span class="n">klant_id</span><span class="p">;</span>
 </code></pre></div>
@@ -1066,7 +1069,7 @@
 <h2 id="joins-left-join">LEFT JOIN</h2>
 <p>Een <code>LEFT JOIN</code> geeft alle records uit de linker tabel terug, zelfs als er geen overeenkomst in de rechter tabel bestaat. De rechter waarden zijn dan <code>NULL</code>.</p>
 <p>Voorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">klanten</span><span class="p">.</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">bestellingen</span><span class="p">.</span><span class="n">bestel_id</span>
+<div class="highlight" id="joins-__highlight_2"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">klanten</span><span class="p">.</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">bestellingen</span><span class="p">.</span><span class="n">bestel_id</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">LEFT</span><span class="w"> </span><span class="k">JOIN</span><span class="w"> </span><span class="n">bestellingen</span><span class="w"> </span><span class="k">ON</span><span class="w"> </span><span class="n">klanten</span><span class="p">.</span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">bestellingen</span><span class="p">.</span><span class="n">klant_id</span><span class="p">;</span>
 </code></pre></div>
@@ -1074,7 +1077,7 @@
 <h2 id="joins-right-join">RIGHT JOIN</h2>
 <p>Een <code>RIGHT JOIN</code> werkt precies andersom: alle records uit de rechter tabel worden getoond, zelfs als er geen overeenkomst in de linker tabel is.</p>
 <p>Voorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">klanten</span><span class="p">.</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">bestellingen</span><span class="p">.</span><span class="n">bestel_id</span>
+<div class="highlight" id="joins-__highlight_3"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">klanten</span><span class="p">.</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">bestellingen</span><span class="p">.</span><span class="n">bestel_id</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">RIGHT</span><span class="w"> </span><span class="k">JOIN</span><span class="w"> </span><span class="n">bestellingen</span><span class="w"> </span><span class="k">ON</span><span class="w"> </span><span class="n">klanten</span><span class="p">.</span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">bestellingen</span><span class="p">.</span><span class="n">klant_id</span><span class="p">;</span>
 </code></pre></div>
@@ -1241,7 +1244,7 @@
 <h2 id="transacties-wat-is-een-transactie">Wat is een transactie?</h2>
 <p>Een transactie is een reeks databasebewerkingen die als één geheel uitgevoerd worden. Als één onderdeel van de transactie mislukt, dan worden de andere wijzigingen vaak ook teruggedraaid.</p>
 <p>Voorbeeld:</p>
-<div class="highlight"><pre><span></span><code><span class="k">BEGIN</span><span class="p">;</span>
+<div class="highlight" id="transacties-__highlight_1"><pre><span></span><code><span class="k">BEGIN</span><span class="p">;</span>
 
 <span class="k">UPDATE</span><span class="w"> </span><span class="n">rekeningen</span><span class="w"> </span><span class="k">SET</span><span class="w"> </span><span class="n">saldo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">saldo</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <span class="k">UPDATE</span><span class="w"> </span><span class="n">rekeningen</span><span class="w"> </span><span class="k">SET</span><span class="w"> </span><span class="n">saldo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">saldo</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
@@ -1276,7 +1279,7 @@
 <li>Durability: bevestigde wijzigingen blijven staan</li>
 </ul>
 <h2 id="transacties-praktisch-voorbeeld">Praktisch voorbeeld</h2>
-<div class="highlight"><pre><span></span><code><span class="k">BEGIN</span><span class="p">;</span>
+<div class="highlight" id="transacties-__highlight_2"><pre><span></span><code><span class="k">BEGIN</span><span class="p">;</span>
 <span class="k">UPDATE</span><span class="w"> </span><span class="n">rekeningen</span><span class="w"> </span><span class="k">SET</span><span class="w"> </span><span class="n">saldo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">saldo</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <span class="k">UPDATE</span><span class="w"> </span><span class="n">rekeningen</span><span class="w"> </span><span class="k">SET</span><span class="w"> </span><span class="n">saldo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">saldo</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">100</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
 <span class="k">COMMIT</span><span class="p">;</span>
@@ -1308,86 +1311,116 @@
 <ol>
 <li>Ontwerp een kleine database voor een webshop met klanten, producten en bestellingen. Noem de belangrijkste tabellen en relaties.</li>
 <li>Beschrijf een praktijkcase uit een school, ziekenhuis of bedrijf waarin je een relationele database zou gebruiken. Leg uit waarom deze structuur geschikt is.</li>
-</ol></section></div><style>.print-site-enumerate-headings #index > h1:before { content: '1 ' }
-
-                .print-site-enumerate-headings #index h2:before { content: '1.' counter(counter-index-2) ' ' }
-                .print-site-enumerate-headings #index h2 {  counter-reset: counter-index-3 ;  counter-increment: counter-index-2 }
-            
-                .print-site-enumerate-headings #index h3:before { content: '1.' counter(counter-index-2) '.' counter(counter-index-3) ' ' }
-                .print-site-enumerate-headings #index h3 {  counter-increment: counter-index-3 }
-            
-.print-site-enumerate-headings #inleiding > h1:before { content: '2 ' }
-
-                .print-site-enumerate-headings #inleiding h2:before { content: '2.' counter(counter-inleiding-2) ' ' }
-                .print-site-enumerate-headings #inleiding h2 {  counter-reset: counter-inleiding-3 ;  counter-increment: counter-inleiding-2 }
-            
-                .print-site-enumerate-headings #inleiding h3:before { content: '2.' counter(counter-inleiding-2) '.' counter(counter-inleiding-3) ' ' }
-                .print-site-enumerate-headings #inleiding h3 {  counter-increment: counter-inleiding-3 }
-            
-.print-site-enumerate-headings #relationele_modellen > h1:before { content: '3 ' }
-
-                .print-site-enumerate-headings #relationele_modellen h2:before { content: '3.' counter(counter-relationele_modellen-2) ' ' }
-                .print-site-enumerate-headings #relationele_modellen h2 {  counter-reset: counter-relationele_modellen-3 ;  counter-increment: counter-relationele_modellen-2 }
-            
-                .print-site-enumerate-headings #relationele_modellen h3:before { content: '3.' counter(counter-relationele_modellen-2) '.' counter(counter-relationele_modellen-3) ' ' }
-                .print-site-enumerate-headings #relationele_modellen h3 {  counter-increment: counter-relationele_modellen-3 }
-            
-.print-site-enumerate-headings #er_diagrammen > h1:before { content: '4 ' }
-
-                .print-site-enumerate-headings #er_diagrammen h2:before { content: '4.' counter(counter-er_diagrammen-2) ' ' }
-                .print-site-enumerate-headings #er_diagrammen h2 {  counter-reset: counter-er_diagrammen-3 ;  counter-increment: counter-er_diagrammen-2 }
-            
-                .print-site-enumerate-headings #er_diagrammen h3:before { content: '4.' counter(counter-er_diagrammen-2) '.' counter(counter-er_diagrammen-3) ' ' }
-                .print-site-enumerate-headings #er_diagrammen h3 {  counter-increment: counter-er_diagrammen-3 }
-            
-.print-site-enumerate-headings #sql_basis > h1:before { content: '5 ' }
-
-                .print-site-enumerate-headings #sql_basis h2:before { content: '5.' counter(counter-sql_basis-2) ' ' }
-                .print-site-enumerate-headings #sql_basis h2 {  counter-reset: counter-sql_basis-3 ;  counter-increment: counter-sql_basis-2 }
-            
-                .print-site-enumerate-headings #sql_basis h3:before { content: '5.' counter(counter-sql_basis-2) '.' counter(counter-sql_basis-3) ' ' }
-                .print-site-enumerate-headings #sql_basis h3 {  counter-increment: counter-sql_basis-3 }
-            
-.print-site-enumerate-headings #joins > h1:before { content: '6 ' }
-
-                .print-site-enumerate-headings #joins h2:before { content: '6.' counter(counter-joins-2) ' ' }
-                .print-site-enumerate-headings #joins h2 {  counter-reset: counter-joins-3 ;  counter-increment: counter-joins-2 }
-            
-                .print-site-enumerate-headings #joins h3:before { content: '6.' counter(counter-joins-2) '.' counter(counter-joins-3) ' ' }
-                .print-site-enumerate-headings #joins h3 {  counter-increment: counter-joins-3 }
-            
-.print-site-enumerate-headings #normalisatie > h1:before { content: '7 ' }
-
-                .print-site-enumerate-headings #normalisatie h2:before { content: '7.' counter(counter-normalisatie-2) ' ' }
-                .print-site-enumerate-headings #normalisatie h2 {  counter-reset: counter-normalisatie-3 ;  counter-increment: counter-normalisatie-2 }
-            
-                .print-site-enumerate-headings #normalisatie h3:before { content: '7.' counter(counter-normalisatie-2) '.' counter(counter-normalisatie-3) ' ' }
-                .print-site-enumerate-headings #normalisatie h3 {  counter-increment: counter-normalisatie-3 }
-            
-.print-site-enumerate-headings #indexen_performantie > h1:before { content: '8 ' }
-
-                .print-site-enumerate-headings #indexen_performantie h2:before { content: '8.' counter(counter-indexen_performantie-2) ' ' }
-                .print-site-enumerate-headings #indexen_performantie h2 {  counter-reset: counter-indexen_performantie-3 ;  counter-increment: counter-indexen_performantie-2 }
-            
-                .print-site-enumerate-headings #indexen_performantie h3:before { content: '8.' counter(counter-indexen_performantie-2) '.' counter(counter-indexen_performantie-3) ' ' }
-                .print-site-enumerate-headings #indexen_performantie h3 {  counter-increment: counter-indexen_performantie-3 }
-            
-.print-site-enumerate-headings #transacties > h1:before { content: '9 ' }
-
-                .print-site-enumerate-headings #transacties h2:before { content: '9.' counter(counter-transacties-2) ' ' }
-                .print-site-enumerate-headings #transacties h2 {  counter-reset: counter-transacties-3 ;  counter-increment: counter-transacties-2 }
-            
-                .print-site-enumerate-headings #transacties h3:before { content: '9.' counter(counter-transacties-2) '.' counter(counter-transacties-3) ' ' }
-                .print-site-enumerate-headings #transacties h3 {  counter-increment: counter-transacties-3 }
-            
-.print-site-enumerate-headings #praktijkcases > h1:before { content: '10 ' }
-
-                .print-site-enumerate-headings #praktijkcases h2:before { content: '10.' counter(counter-praktijkcases-2) ' ' }
-                .print-site-enumerate-headings #praktijkcases h2 {  counter-reset: counter-praktijkcases-3 ;  counter-increment: counter-praktijkcases-2 }
-            
-                .print-site-enumerate-headings #praktijkcases h3:before { content: '10.' counter(counter-praktijkcases-2) '.' counter(counter-praktijkcases-3) ' ' }
-                .print-site-enumerate-headings #praktijkcases h3 {  counter-increment: counter-praktijkcases-3 }
-            </style>
+</ol></section></div><style>.print-site-enumerate-headings [id="index"] h2:before { content: '1.' counter(counter-1-h2) ' ' }
+.print-site-enumerate-headings [id="index"] h2 { counter-reset: counter-1-h3 counter-1-h4 counter-1-h5 counter-1-h6; counter-increment: counter-1-h2 }
+.print-site-enumerate-headings [id="index"] h3:before { content: '1.' counter(counter-1-h2) '.' counter(counter-1-h3) ' ' }
+.print-site-enumerate-headings [id="index"] h3 { counter-reset: counter-1-h4 counter-1-h5 counter-1-h6; counter-increment: counter-1-h3 }
+.print-site-enumerate-headings [id="index"] h4:before { content: '1.' counter(counter-1-h2) '.' counter(counter-1-h3) '.' counter(counter-1-h4) ' ' }
+.print-site-enumerate-headings [id="index"] h4 { counter-reset: counter-1-h5 counter-1-h6; counter-increment: counter-1-h4 }
+.print-site-enumerate-headings [id="index"] h5:before { content: '1.' counter(counter-1-h2) '.' counter(counter-1-h3) '.' counter(counter-1-h4) '.' counter(counter-1-h5) ' ' }
+.print-site-enumerate-headings [id="index"] h5 { counter-reset: counter-1-h6; counter-increment: counter-1-h5 }
+.print-site-enumerate-headings [id="index"] h6:before { content: '1.' counter(counter-1-h2) '.' counter(counter-1-h3) '.' counter(counter-1-h4) '.' counter(counter-1-h5) '.' counter(counter-1-h6) ' ' }
+.print-site-enumerate-headings [id="index"] h6 { counter-increment: counter-1-h6 }
+.print-site-enumerate-headings [id="index"] > h1:before { content: '1 ' }
+.print-site-enumerate-headings [id="inleiding"] h2:before { content: '2.' counter(counter-2-h2) ' ' }
+.print-site-enumerate-headings [id="inleiding"] h2 { counter-reset: counter-2-h3 counter-2-h4 counter-2-h5 counter-2-h6; counter-increment: counter-2-h2 }
+.print-site-enumerate-headings [id="inleiding"] h3:before { content: '2.' counter(counter-2-h2) '.' counter(counter-2-h3) ' ' }
+.print-site-enumerate-headings [id="inleiding"] h3 { counter-reset: counter-2-h4 counter-2-h5 counter-2-h6; counter-increment: counter-2-h3 }
+.print-site-enumerate-headings [id="inleiding"] h4:before { content: '2.' counter(counter-2-h2) '.' counter(counter-2-h3) '.' counter(counter-2-h4) ' ' }
+.print-site-enumerate-headings [id="inleiding"] h4 { counter-reset: counter-2-h5 counter-2-h6; counter-increment: counter-2-h4 }
+.print-site-enumerate-headings [id="inleiding"] h5:before { content: '2.' counter(counter-2-h2) '.' counter(counter-2-h3) '.' counter(counter-2-h4) '.' counter(counter-2-h5) ' ' }
+.print-site-enumerate-headings [id="inleiding"] h5 { counter-reset: counter-2-h6; counter-increment: counter-2-h5 }
+.print-site-enumerate-headings [id="inleiding"] h6:before { content: '2.' counter(counter-2-h2) '.' counter(counter-2-h3) '.' counter(counter-2-h4) '.' counter(counter-2-h5) '.' counter(counter-2-h6) ' ' }
+.print-site-enumerate-headings [id="inleiding"] h6 { counter-increment: counter-2-h6 }
+.print-site-enumerate-headings [id="inleiding"] > h1:before { content: '2 ' }
+.print-site-enumerate-headings [id="relationele_modellen"] h2:before { content: '3.' counter(counter-3-h2) ' ' }
+.print-site-enumerate-headings [id="relationele_modellen"] h2 { counter-reset: counter-3-h3 counter-3-h4 counter-3-h5 counter-3-h6; counter-increment: counter-3-h2 }
+.print-site-enumerate-headings [id="relationele_modellen"] h3:before { content: '3.' counter(counter-3-h2) '.' counter(counter-3-h3) ' ' }
+.print-site-enumerate-headings [id="relationele_modellen"] h3 { counter-reset: counter-3-h4 counter-3-h5 counter-3-h6; counter-increment: counter-3-h3 }
+.print-site-enumerate-headings [id="relationele_modellen"] h4:before { content: '3.' counter(counter-3-h2) '.' counter(counter-3-h3) '.' counter(counter-3-h4) ' ' }
+.print-site-enumerate-headings [id="relationele_modellen"] h4 { counter-reset: counter-3-h5 counter-3-h6; counter-increment: counter-3-h4 }
+.print-site-enumerate-headings [id="relationele_modellen"] h5:before { content: '3.' counter(counter-3-h2) '.' counter(counter-3-h3) '.' counter(counter-3-h4) '.' counter(counter-3-h5) ' ' }
+.print-site-enumerate-headings [id="relationele_modellen"] h5 { counter-reset: counter-3-h6; counter-increment: counter-3-h5 }
+.print-site-enumerate-headings [id="relationele_modellen"] h6:before { content: '3.' counter(counter-3-h2) '.' counter(counter-3-h3) '.' counter(counter-3-h4) '.' counter(counter-3-h5) '.' counter(counter-3-h6) ' ' }
+.print-site-enumerate-headings [id="relationele_modellen"] h6 { counter-increment: counter-3-h6 }
+.print-site-enumerate-headings [id="relationele_modellen"] > h1:before { content: '3 ' }
+.print-site-enumerate-headings [id="er_diagrammen"] h2:before { content: '4.' counter(counter-4-h2) ' ' }
+.print-site-enumerate-headings [id="er_diagrammen"] h2 { counter-reset: counter-4-h3 counter-4-h4 counter-4-h5 counter-4-h6; counter-increment: counter-4-h2 }
+.print-site-enumerate-headings [id="er_diagrammen"] h3:before { content: '4.' counter(counter-4-h2) '.' counter(counter-4-h3) ' ' }
+.print-site-enumerate-headings [id="er_diagrammen"] h3 { counter-reset: counter-4-h4 counter-4-h5 counter-4-h6; counter-increment: counter-4-h3 }
+.print-site-enumerate-headings [id="er_diagrammen"] h4:before { content: '4.' counter(counter-4-h2) '.' counter(counter-4-h3) '.' counter(counter-4-h4) ' ' }
+.print-site-enumerate-headings [id="er_diagrammen"] h4 { counter-reset: counter-4-h5 counter-4-h6; counter-increment: counter-4-h4 }
+.print-site-enumerate-headings [id="er_diagrammen"] h5:before { content: '4.' counter(counter-4-h2) '.' counter(counter-4-h3) '.' counter(counter-4-h4) '.' counter(counter-4-h5) ' ' }
+.print-site-enumerate-headings [id="er_diagrammen"] h5 { counter-reset: counter-4-h6; counter-increment: counter-4-h5 }
+.print-site-enumerate-headings [id="er_diagrammen"] h6:before { content: '4.' counter(counter-4-h2) '.' counter(counter-4-h3) '.' counter(counter-4-h4) '.' counter(counter-4-h5) '.' counter(counter-4-h6) ' ' }
+.print-site-enumerate-headings [id="er_diagrammen"] h6 { counter-increment: counter-4-h6 }
+.print-site-enumerate-headings [id="er_diagrammen"] > h1:before { content: '4 ' }
+.print-site-enumerate-headings [id="sql_basis"] h2:before { content: '5.' counter(counter-5-h2) ' ' }
+.print-site-enumerate-headings [id="sql_basis"] h2 { counter-reset: counter-5-h3 counter-5-h4 counter-5-h5 counter-5-h6; counter-increment: counter-5-h2 }
+.print-site-enumerate-headings [id="sql_basis"] h3:before { content: '5.' counter(counter-5-h2) '.' counter(counter-5-h3) ' ' }
+.print-site-enumerate-headings [id="sql_basis"] h3 { counter-reset: counter-5-h4 counter-5-h5 counter-5-h6; counter-increment: counter-5-h3 }
+.print-site-enumerate-headings [id="sql_basis"] h4:before { content: '5.' counter(counter-5-h2) '.' counter(counter-5-h3) '.' counter(counter-5-h4) ' ' }
+.print-site-enumerate-headings [id="sql_basis"] h4 { counter-reset: counter-5-h5 counter-5-h6; counter-increment: counter-5-h4 }
+.print-site-enumerate-headings [id="sql_basis"] h5:before { content: '5.' counter(counter-5-h2) '.' counter(counter-5-h3) '.' counter(counter-5-h4) '.' counter(counter-5-h5) ' ' }
+.print-site-enumerate-headings [id="sql_basis"] h5 { counter-reset: counter-5-h6; counter-increment: counter-5-h5 }
+.print-site-enumerate-headings [id="sql_basis"] h6:before { content: '5.' counter(counter-5-h2) '.' counter(counter-5-h3) '.' counter(counter-5-h4) '.' counter(counter-5-h5) '.' counter(counter-5-h6) ' ' }
+.print-site-enumerate-headings [id="sql_basis"] h6 { counter-increment: counter-5-h6 }
+.print-site-enumerate-headings [id="sql_basis"] > h1:before { content: '5 ' }
+.print-site-enumerate-headings [id="joins"] h2:before { content: '6.' counter(counter-6-h2) ' ' }
+.print-site-enumerate-headings [id="joins"] h2 { counter-reset: counter-6-h3 counter-6-h4 counter-6-h5 counter-6-h6; counter-increment: counter-6-h2 }
+.print-site-enumerate-headings [id="joins"] h3:before { content: '6.' counter(counter-6-h2) '.' counter(counter-6-h3) ' ' }
+.print-site-enumerate-headings [id="joins"] h3 { counter-reset: counter-6-h4 counter-6-h5 counter-6-h6; counter-increment: counter-6-h3 }
+.print-site-enumerate-headings [id="joins"] h4:before { content: '6.' counter(counter-6-h2) '.' counter(counter-6-h3) '.' counter(counter-6-h4) ' ' }
+.print-site-enumerate-headings [id="joins"] h4 { counter-reset: counter-6-h5 counter-6-h6; counter-increment: counter-6-h4 }
+.print-site-enumerate-headings [id="joins"] h5:before { content: '6.' counter(counter-6-h2) '.' counter(counter-6-h3) '.' counter(counter-6-h4) '.' counter(counter-6-h5) ' ' }
+.print-site-enumerate-headings [id="joins"] h5 { counter-reset: counter-6-h6; counter-increment: counter-6-h5 }
+.print-site-enumerate-headings [id="joins"] h6:before { content: '6.' counter(counter-6-h2) '.' counter(counter-6-h3) '.' counter(counter-6-h4) '.' counter(counter-6-h5) '.' counter(counter-6-h6) ' ' }
+.print-site-enumerate-headings [id="joins"] h6 { counter-increment: counter-6-h6 }
+.print-site-enumerate-headings [id="joins"] > h1:before { content: '6 ' }
+.print-site-enumerate-headings [id="normalisatie"] h2:before { content: '7.' counter(counter-7-h2) ' ' }
+.print-site-enumerate-headings [id="normalisatie"] h2 { counter-reset: counter-7-h3 counter-7-h4 counter-7-h5 counter-7-h6; counter-increment: counter-7-h2 }
+.print-site-enumerate-headings [id="normalisatie"] h3:before { content: '7.' counter(counter-7-h2) '.' counter(counter-7-h3) ' ' }
+.print-site-enumerate-headings [id="normalisatie"] h3 { counter-reset: counter-7-h4 counter-7-h5 counter-7-h6; counter-increment: counter-7-h3 }
+.print-site-enumerate-headings [id="normalisatie"] h4:before { content: '7.' counter(counter-7-h2) '.' counter(counter-7-h3) '.' counter(counter-7-h4) ' ' }
+.print-site-enumerate-headings [id="normalisatie"] h4 { counter-reset: counter-7-h5 counter-7-h6; counter-increment: counter-7-h4 }
+.print-site-enumerate-headings [id="normalisatie"] h5:before { content: '7.' counter(counter-7-h2) '.' counter(counter-7-h3) '.' counter(counter-7-h4) '.' counter(counter-7-h5) ' ' }
+.print-site-enumerate-headings [id="normalisatie"] h5 { counter-reset: counter-7-h6; counter-increment: counter-7-h5 }
+.print-site-enumerate-headings [id="normalisatie"] h6:before { content: '7.' counter(counter-7-h2) '.' counter(counter-7-h3) '.' counter(counter-7-h4) '.' counter(counter-7-h5) '.' counter(counter-7-h6) ' ' }
+.print-site-enumerate-headings [id="normalisatie"] h6 { counter-increment: counter-7-h6 }
+.print-site-enumerate-headings [id="normalisatie"] > h1:before { content: '7 ' }
+.print-site-enumerate-headings [id="indexen_performantie"] h2:before { content: '8.' counter(counter-8-h2) ' ' }
+.print-site-enumerate-headings [id="indexen_performantie"] h2 { counter-reset: counter-8-h3 counter-8-h4 counter-8-h5 counter-8-h6; counter-increment: counter-8-h2 }
+.print-site-enumerate-headings [id="indexen_performantie"] h3:before { content: '8.' counter(counter-8-h2) '.' counter(counter-8-h3) ' ' }
+.print-site-enumerate-headings [id="indexen_performantie"] h3 { counter-reset: counter-8-h4 counter-8-h5 counter-8-h6; counter-increment: counter-8-h3 }
+.print-site-enumerate-headings [id="indexen_performantie"] h4:before { content: '8.' counter(counter-8-h2) '.' counter(counter-8-h3) '.' counter(counter-8-h4) ' ' }
+.print-site-enumerate-headings [id="indexen_performantie"] h4 { counter-reset: counter-8-h5 counter-8-h6; counter-increment: counter-8-h4 }
+.print-site-enumerate-headings [id="indexen_performantie"] h5:before { content: '8.' counter(counter-8-h2) '.' counter(counter-8-h3) '.' counter(counter-8-h4) '.' counter(counter-8-h5) ' ' }
+.print-site-enumerate-headings [id="indexen_performantie"] h5 { counter-reset: counter-8-h6; counter-increment: counter-8-h5 }
+.print-site-enumerate-headings [id="indexen_performantie"] h6:before { content: '8.' counter(counter-8-h2) '.' counter(counter-8-h3) '.' counter(counter-8-h4) '.' counter(counter-8-h5) '.' counter(counter-8-h6) ' ' }
+.print-site-enumerate-headings [id="indexen_performantie"] h6 { counter-increment: counter-8-h6 }
+.print-site-enumerate-headings [id="indexen_performantie"] > h1:before { content: '8 ' }
+.print-site-enumerate-headings [id="transacties"] h2:before { content: '9.' counter(counter-9-h2) ' ' }
+.print-site-enumerate-headings [id="transacties"] h2 { counter-reset: counter-9-h3 counter-9-h4 counter-9-h5 counter-9-h6; counter-increment: counter-9-h2 }
+.print-site-enumerate-headings [id="transacties"] h3:before { content: '9.' counter(counter-9-h2) '.' counter(counter-9-h3) ' ' }
+.print-site-enumerate-headings [id="transacties"] h3 { counter-reset: counter-9-h4 counter-9-h5 counter-9-h6; counter-increment: counter-9-h3 }
+.print-site-enumerate-headings [id="transacties"] h4:before { content: '9.' counter(counter-9-h2) '.' counter(counter-9-h3) '.' counter(counter-9-h4) ' ' }
+.print-site-enumerate-headings [id="transacties"] h4 { counter-reset: counter-9-h5 counter-9-h6; counter-increment: counter-9-h4 }
+.print-site-enumerate-headings [id="transacties"] h5:before { content: '9.' counter(counter-9-h2) '.' counter(counter-9-h3) '.' counter(counter-9-h4) '.' counter(counter-9-h5) ' ' }
+.print-site-enumerate-headings [id="transacties"] h5 { counter-reset: counter-9-h6; counter-increment: counter-9-h5 }
+.print-site-enumerate-headings [id="transacties"] h6:before { content: '9.' counter(counter-9-h2) '.' counter(counter-9-h3) '.' counter(counter-9-h4) '.' counter(counter-9-h5) '.' counter(counter-9-h6) ' ' }
+.print-site-enumerate-headings [id="transacties"] h6 { counter-increment: counter-9-h6 }
+.print-site-enumerate-headings [id="transacties"] > h1:before { content: '9 ' }
+.print-site-enumerate-headings [id="praktijkcases"] h2:before { content: '10.' counter(counter-10-h2) ' ' }
+.print-site-enumerate-headings [id="praktijkcases"] h2 { counter-reset: counter-10-h3 counter-10-h4 counter-10-h5 counter-10-h6; counter-increment: counter-10-h2 }
+.print-site-enumerate-headings [id="praktijkcases"] h3:before { content: '10.' counter(counter-10-h2) '.' counter(counter-10-h3) ' ' }
+.print-site-enumerate-headings [id="praktijkcases"] h3 { counter-reset: counter-10-h4 counter-10-h5 counter-10-h6; counter-increment: counter-10-h3 }
+.print-site-enumerate-headings [id="praktijkcases"] h4:before { content: '10.' counter(counter-10-h2) '.' counter(counter-10-h3) '.' counter(counter-10-h4) ' ' }
+.print-site-enumerate-headings [id="praktijkcases"] h4 { counter-reset: counter-10-h5 counter-10-h6; counter-increment: counter-10-h4 }
+.print-site-enumerate-headings [id="praktijkcases"] h5:before { content: '10.' counter(counter-10-h2) '.' counter(counter-10-h3) '.' counter(counter-10-h4) '.' counter(counter-10-h5) ' ' }
+.print-site-enumerate-headings [id="praktijkcases"] h5 { counter-reset: counter-10-h6; counter-increment: counter-10-h5 }
+.print-site-enumerate-headings [id="praktijkcases"] h6:before { content: '10.' counter(counter-10-h2) '.' counter(counter-10-h3) '.' counter(counter-10-h4) '.' counter(counter-10-h5) '.' counter(counter-10-h6) ' ' }
+.print-site-enumerate-headings [id="praktijkcases"] h6 { counter-increment: counter-10-h6 }
+.print-site-enumerate-headings [id="praktijkcases"] > h1:before { content: '10 ' }</style><style>.md-sidebar--primary, .md-tabs, .md-search, .navbar { display: none !important; }</style>
 
 
 
@@ -1437,12 +1470,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "/", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
-      
-        <script src="../js/print-site.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
