@@ -8,13 +8,27 @@ Voorbeeld:
 
 ```sql
 CREATE TABLE klanten (
-    klant_id INT,
+    klant_id INT PRIMARY KEY,
     naam VARCHAR(100),
+    email VARCHAR(100),
     geboortedatum DATE
 );
 ```
 
-Dit maakt een tabel `klanten` met een kolom voor een getal, een kolom voor tekst en een kolom voor een datum.
+Dit maakt een tabel `klanten` met een kolom voor een getal, kolommen voor tekst en een kolom voor een datum. `klant_id` is de primaire sleutel: elke klant krijgt een unieke identificatie.
+
+Een vreemde sleutel verwijst naar de primaire sleutel van een andere tabel. Zo kun je tabellen aan elkaar koppelen en voorkom je dat een bestelling verwijst naar een klant die niet bestaat:
+
+```sql
+CREATE TABLE bestellingen (
+    bestel_id INT PRIMARY KEY,
+    klant_id INT,
+    totaal DECIMAL(10,2),
+    FOREIGN KEY (klant_id) REFERENCES klanten(klant_id)
+);
+```
+
+In dit voorbeeld is `bestel_id` de primaire sleutel van `bestellingen`. De vreemde sleutel `klant_id` verwijst naar `klant_id` in `klanten`.
 
 ## SELECT
 
@@ -59,17 +73,17 @@ ORDER BY naam ASC;
 Basisvoorbeeld:
 
 ```sql
-INSERT INTO klanten (naam, email)
-VALUES ('Anna', 'anna@example.com');
+INSERT INTO klanten (klant_id, naam, email)
+VALUES (1, 'Anna', 'anna@example.com');
 ```
 
 Je kunt meerdere records tegelijk invoegen:
 
 ```sql
-INSERT INTO klanten (naam, email)
+INSERT INTO klanten (klant_id, naam, email)
 VALUES
-    ('Bob', 'bob@example.com'),
-    ('Celine', 'celine@example.com');
+    (2, 'Bob', 'bob@example.com'),
+    (3, 'Celine', 'celine@example.com');
 ```
 
 ## UPDATE
