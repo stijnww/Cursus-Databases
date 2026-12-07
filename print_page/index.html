@@ -944,49 +944,59 @@
 <p>Met <code>CREATE TABLE</code> maak je een nieuwe tabel aan. Je geeft de tabel een naam en bepaalt welke kolommen erin staan. Per kolom geef je een datatype op, bijvoorbeeld voor tekst, getallen of datums.</p>
 <p>Voorbeeld:</p>
 <div class="highlight" id="sql_basis-__highlight_1"><pre><span></span><code><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span>
-<span class="w">    </span><span class="n">klant_id</span><span class="w"> </span><span class="nb">INT</span><span class="p">,</span>
+<span class="w">    </span><span class="n">klant_id</span><span class="w"> </span><span class="nb">INT</span><span class="w"> </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="p">,</span>
 <span class="w">    </span><span class="n">naam</span><span class="w"> </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">100</span><span class="p">),</span>
+<span class="w">    </span><span class="n">email</span><span class="w"> </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">100</span><span class="p">),</span>
 <span class="w">    </span><span class="n">geboortedatum</span><span class="w"> </span><span class="nb">DATE</span>
 <span class="p">);</span>
 </code></pre></div>
-<p>Dit maakt een tabel <code>klanten</code> met een kolom voor een getal, een kolom voor tekst en een kolom voor een datum.</p>
+<p>Dit maakt een tabel <code>klanten</code> met een kolom voor een getal, kolommen voor tekst en een kolom voor een datum. <code>klant_id</code> is de primaire sleutel: elke klant krijgt een unieke identificatie.</p>
+<p>Een vreemde sleutel verwijst naar de primaire sleutel van een andere tabel. Zo kun je tabellen aan elkaar koppelen en voorkom je dat een bestelling verwijst naar een klant die niet bestaat:</p>
+<div class="highlight" id="sql_basis-__highlight_2"><pre><span></span><code><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">bestellingen</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="n">bestel_id</span><span class="w"> </span><span class="nb">INT</span><span class="w"> </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">klant_id</span><span class="w"> </span><span class="nb">INT</span><span class="p">,</span>
+<span class="w">    </span><span class="n">totaal</span><span class="w"> </span><span class="nb">DECIMAL</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">2</span><span class="p">),</span>
+<span class="w">    </span><span class="k">FOREIGN</span><span class="w"> </span><span class="k">KEY</span><span class="w"> </span><span class="p">(</span><span class="n">klant_id</span><span class="p">)</span><span class="w"> </span><span class="k">REFERENCES</span><span class="w"> </span><span class="n">klanten</span><span class="p">(</span><span class="n">klant_id</span><span class="p">)</span>
+<span class="p">);</span>
+</code></pre></div>
+<p>In dit voorbeeld is <code>bestel_id</code> de primaire sleutel van <code>bestellingen</code>. De vreemde sleutel <code>klant_id</code> verwijst naar <code>klant_id</code> in <code>klanten</code>.</p>
 <h2 id="sql_basis-select">SELECT</h2>
 <p><code>SELECT</code> wordt gebruikt om gegevens uit een database op te halen. Het is waarschijnlijk het meest gebruikte SQL-commando.</p>
 <p>Basisvoorbeeld:</p>
-<div class="highlight" id="sql_basis-__highlight_2"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="o">*</span>
+<div class="highlight" id="sql_basis-__highlight_3"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="o">*</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span><span class="p">;</span>
 </code></pre></div>
 <p>Deze query geeft alle kolommen en alle rijen uit de tabel <code>klanten</code> terug.</p>
 <p>Als je alleen bepaalde kolommen wilt zien:</p>
-<div class="highlight" id="sql_basis-__highlight_3"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
+<div class="highlight" id="sql_basis-__highlight_4"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span><span class="p">;</span>
 </code></pre></div>
 <p>Je kunt ook voorwaarden toevoegen met <code>WHERE</code>:</p>
-<div class="highlight" id="sql_basis-__highlight_4"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
+<div class="highlight" id="sql_basis-__highlight_5"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 </code></pre></div>
 <p>Met <code>ORDER BY</code> kun je resultaten sorteren:</p>
-<div class="highlight" id="sql_basis-__highlight_5"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
+<div class="highlight" id="sql_basis-__highlight_6"><pre><span></span><code><span class="k">SELECT</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span>
 <span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">ORDER</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="n">naam</span><span class="w"> </span><span class="k">ASC</span><span class="p">;</span>
 </code></pre></div>
 <h2 id="sql_basis-insert">INSERT</h2>
 <p><code>INSERT</code> wordt gebruikt om nieuwe records aan een tabel toe te voegen.</p>
 <p>Basisvoorbeeld:</p>
-<div class="highlight" id="sql_basis-__highlight_6"><pre><span></span><code><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span><span class="p">)</span>
-<span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="s1">'Anna'</span><span class="p">,</span><span class="w"> </span><span class="s1">'anna@example.com'</span><span class="p">);</span>
+<div class="highlight" id="sql_basis-__highlight_7"><pre><span></span><code><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span><span class="n">klant_id</span><span class="p">,</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span><span class="p">)</span>
+<span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="s1">'Anna'</span><span class="p">,</span><span class="w"> </span><span class="s1">'anna@example.com'</span><span class="p">);</span>
 </code></pre></div>
 <p>Je kunt meerdere records tegelijk invoegen:</p>
-<div class="highlight" id="sql_basis-__highlight_7"><pre><span></span><code><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span><span class="p">)</span>
+<div class="highlight" id="sql_basis-__highlight_8"><pre><span></span><code><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="n">klanten</span><span class="w"> </span><span class="p">(</span><span class="n">klant_id</span><span class="p">,</span><span class="w"> </span><span class="n">naam</span><span class="p">,</span><span class="w"> </span><span class="n">email</span><span class="p">)</span>
 <span class="k">VALUES</span>
-<span class="w">    </span><span class="p">(</span><span class="s1">'Bob'</span><span class="p">,</span><span class="w"> </span><span class="s1">'bob@example.com'</span><span class="p">),</span>
-<span class="w">    </span><span class="p">(</span><span class="s1">'Celine'</span><span class="p">,</span><span class="w"> </span><span class="s1">'celine@example.com'</span><span class="p">);</span>
+<span class="w">    </span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="s1">'Bob'</span><span class="p">,</span><span class="w"> </span><span class="s1">'bob@example.com'</span><span class="p">),</span>
+<span class="w">    </span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="s1">'Celine'</span><span class="p">,</span><span class="w"> </span><span class="s1">'celine@example.com'</span><span class="p">);</span>
 </code></pre></div>
 <h2 id="sql_basis-update">UPDATE</h2>
 <p><code>UPDATE</code> wordt gebruikt om bestaande gegevens te wijzigen.</p>
 <p>Voorbeeld:</p>
-<div class="highlight" id="sql_basis-__highlight_8"><pre><span></span><code><span class="k">UPDATE</span><span class="w"> </span><span class="n">klanten</span>
+<div class="highlight" id="sql_basis-__highlight_9"><pre><span></span><code><span class="k">UPDATE</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">SET</span><span class="w"> </span><span class="n">email</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'nieuw@email.com'</span>
 <span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 </code></pre></div>
@@ -994,7 +1004,7 @@
 <h2 id="sql_basis-delete">DELETE</h2>
 <p><code>DELETE</code> wordt gebruikt om records uit een tabel te verwijderen.</p>
 <p>Voorbeeld:</p>
-<div class="highlight" id="sql_basis-__highlight_9"><pre><span></span><code><span class="k">DELETE</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
+<div class="highlight" id="sql_basis-__highlight_10"><pre><span></span><code><span class="k">DELETE</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">klanten</span>
 <span class="k">WHERE</span><span class="w"> </span><span class="n">klant_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 </code></pre></div>
 <p>Let op: ook hier is <code>WHERE</code> belangrijk. Zonder <code>WHERE</code> zouden alle gegevens uit de tabel worden verwijderd.</p>
