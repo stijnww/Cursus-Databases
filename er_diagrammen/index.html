@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -361,9 +361,7 @@
       
         
 
-  
-
-<nav class="md-nav md-nav--secondary" aria-label="Overzicht inhoud">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
   
@@ -372,7 +370,7 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Overzicht inhoud
+      Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
@@ -642,9 +640,7 @@
                   <div class="md-sidebar__inner">
                     
 
-  
-
-<nav class="md-nav md-nav--secondary" aria-label="Overzicht inhoud">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
   
@@ -653,7 +649,7 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Overzicht inhoud
+      Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
@@ -767,8 +763,16 @@
 <li>relatie: de verbinding tussen entiteiten.</li>
 </ul>
 <p>Voorbeeld:</p>
-<p><img alt="ER-entiteit Klant met de attributen klant_id, naam en email" src="../assets/images/er-entiteit-klant.svg" /></p>
-<p><img alt="ER-entiteit Bestelling met de attributen bestel_id, datum en totaal" src="../assets/images/er-entiteit-bestelling.svg" /></p>
+<ul>
+<li>Entiteit: <code>Klant</code></li>
+<li>klant_id</li>
+<li>naam</li>
+<li>email</li>
+<li>Entiteit: <code>Bestelling</code></li>
+<li>bestel_id</li>
+<li>datum</li>
+<li>totaal</li>
+</ul>
 <p>Deze entiteiten zijn niet zomaar los van elkaar; ze hebben een betekenisvolle relatie: een klant plaatst een bestelling.</p>
 <h2 id="relaties-tussen-entiteiten">Relaties tussen entiteiten</h2>
 <p>Relaties beschrijven hoe twee entiteiten met elkaar verbonden zijn. Hierbij kun je denken aan:</p>
@@ -783,7 +787,6 @@
 <li>elke bestelling hoort bij één klant.</li>
 </ul>
 <p>Dus de relatie tussen <code>Klant</code> en <code>Bestelling</code> is een één-op-veel-relatie.</p>
-<p><img alt="ER-diagram met de entiteiten Klant en Bestelling en hun één-op-veel-relatie" src="../assets/images/er-klant-bestelling.svg" /></p>
 <p>ER-diagrammen maken dit inzichtelijk zonder dat je meteen te maken hebt met SQL of technische details.</p>
 <h2 id="cardinaliteit">Cardinaliteit</h2>
 <p>Cardinaliteit beschrijft hoeveel records van de ene entiteit kunnen samenhangen met hoeveel records van een andere entiteit.</p>
@@ -794,7 +797,6 @@
 <li>veel-op-veel: meerdere studenten volgen meerdere cursussen.</li>
 </ul>
 <p>Bij ER-modelleren wordt cardinaliteit vaak weergegeven met symbolen die aangeven hoeveel exemplaren er maximaal aan elkaar gekoppeld kunnen zijn.</p>
-<p><img alt="Voorbeelden van één-op-één-, één-op-veel- en veel-op-veel-cardinaliteit" src="../assets/images/er-cardinaliteiten.svg" /></p>
 <p>Dit is belangrijk omdat de juiste relaties bepalen hoe je de tabellen in een database gaat structureren.</p>
 <blockquote>
 <p>Een ER-diagram is een blauwdruk voor de database: het laat zien wat de data betekent en hoe de verschillende delen van het model met elkaar verbonden zijn.</p>
@@ -807,8 +809,16 @@
 <li>Cardinaliteit = hoeveel records ermee samenhangen</li>
 </ul>
 <h3 id="mini-voorbeeld">Mini-voorbeeld</h3>
-<p><img alt="ER-entiteit Klant met de attributen klant_id, naam en email" src="../assets/images/er-entiteit-klant.svg" /></p>
-<p><img alt="ER-entiteit Bestelling met de attributen bestel_id, datum en totaal" src="../assets/images/er-entiteit-bestelling.svg" /></p>
+<ul>
+<li>Klant</li>
+<li>klant_id</li>
+<li>naam</li>
+<li>email</li>
+<li>Bestelling</li>
+<li>bestel_id</li>
+<li>datum</li>
+<li>totaal</li>
+</ul>
 <p>Relatie: één klant kan meerdere bestellingen plaatsen.</p>
 <h2 id="visuele-gedachtegang">Visuele gedachtegang</h2>
 <p>Voordat je SQL schrijft, moet je eerst begrijpen wat de echte gegevens zijn en hoe ze samenhangen. Een ER-diagram helpt je dat te zien zonder direct in SQL te denken.</p>
@@ -866,12 +876,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
-      
-        <script src="../js/print-site.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
